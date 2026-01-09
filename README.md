@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0008-string-to-integer-atoi) |
 | [0065-valid-number](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0065-valid-number) |
+| [0093-restore-ip-addresses](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0093-restore-ip-addresses) |
 | [0208-implement-trie-prefix-tree](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 ## Design
 |  |
@@ -119,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
+## Backtracking
+|  |
+| ------- |
+| [0093-restore-ip-addresses](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0093-restore-ip-addresses) |
 <!---LeetCode Topics End-->
