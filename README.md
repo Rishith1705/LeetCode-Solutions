@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0182-duplicate-emails](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0182-duplicate-emails) |
 | [0184-department-highest-salary](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0184-department-highest-salary) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
+| [1729-find-followers-count](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1729-find-followers-count) |
 | [3436-find-valid-emails](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/3436-find-valid-emails) |
 ## Backtracking
 |  |
