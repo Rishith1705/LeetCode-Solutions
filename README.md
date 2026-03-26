@@ -227,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1873-calculate-special-bonus](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1873-calculate-special-bonus) |
+| [1890-the-latest-login-in-2020](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1890-the-latest-login-in-2020) |
 | [3436-find-valid-emails](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/3436-find-valid-emails) |
 ## Backtracking
 |  |
