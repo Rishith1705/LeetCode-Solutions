@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0051-n-queens](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0134-gas-station](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0136-single-number) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0222-count-complete-tree-nodes](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0805-split-array-with-same-average](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0805-split-array-with-same-average) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0093-restore-ip-addresses](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0093-restore-ip-addresses) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1980-find-unique-binary-string](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1980-find-unique-binary-string) |
