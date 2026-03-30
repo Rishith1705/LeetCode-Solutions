@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0805-split-array-with-same-average](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0805-split-array-with-same-average) |
 | [1009-complement-of-base-10-integer](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1009-complement-of-base-10-integer) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Bitmask
 |  |
 | ------- |
