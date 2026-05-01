@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0220-contains-duplicate-iii](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
+| [0396-rotate-function](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0396-rotate-function) |
 | [0805-split-array-with-same-average](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0805-split-array-with-same-average) |
 | [0874-walking-robot-simulation](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0874-walking-robot-simulation) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [0396-rotate-function](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0396-rotate-function) |
 | [0805-split-array-with-same-average](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0805-split-array-with-same-average) |
 | [1622-fancy-sequence](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1622-fancy-sequence) |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1878-get-biggest-three-rhombus-sums-in-a-grid) |
@@ -216,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0396-rotate-function](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0396-rotate-function) |
 | [0805-split-array-with-same-average](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0805-split-array-with-same-average) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
