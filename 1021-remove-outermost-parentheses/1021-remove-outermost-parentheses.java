@@ -1,16 +1,16 @@
 class Solution {
     public String removeOuterParentheses(String s) {
         StringBuilder res=new StringBuilder();
-        int level=0;
+        int lel=0;
         for(char ch:s.toCharArray()){
             if(ch=='('){
-                if(level>0){
+                if(lel>0){
                     res.append(ch);
                 }
-                level++;
-            }else if(ch==')'){
-                level--;
-                if(level>0){
+                lel++;
+            }else{
+                lel--;
+                if(lel>0){
                     res.append(ch);
                 }
             }
