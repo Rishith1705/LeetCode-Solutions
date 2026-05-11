@@ -4,7 +4,7 @@ class Solution {
         int ans=0;
         for(char ch:s.toCharArray()){
             if(ch=='(')p++;
-            else if(ch==')') p--;
+            else if(ch==')')p--;
             ans=Math.max(ans,p);
         }
         return ans;
