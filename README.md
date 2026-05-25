@@ -418,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0185-department-top-three-salaries](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0185-department-top-three-salaries) |
 | [0196-delete-duplicate-emails](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0197-rising-temperature) |
+| [0262-trips-and-users](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0262-trips-and-users) |
 | [0595-big-countries](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0595-big-countries) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [1729-find-followers-count](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1729-find-followers-count) |
