@@ -405,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0181-employees-earning-more-than-their-managers](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0182-duplicate-emails) |
 | [0184-department-highest-salary](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0184-department-highest-salary) |
+| [0595-big-countries](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0595-big-countries) |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [1729-find-followers-count](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1729-find-followers-count) |
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
