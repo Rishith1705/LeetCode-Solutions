@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0396-rotate-function](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0396-rotate-function) |
 | [0650-2-keys-keyboard](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0650-2-keys-keyboard) |
 | [0788-rotated-digits](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0788-rotated-digits) |
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0396-rotate-function](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0396-rotate-function) |
 | [0410-split-array-largest-sum](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0516-longest-palindromic-subsequence) |
@@ -456,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0078-subsets) |
 | [0093-restore-ip-addresses](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0095-unique-binary-search-trees-ii) |
+| [0357-count-numbers-with-unique-digits](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
 | [1980-find-unique-binary-string](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1980-find-unique-binary-string) |
 ## Two Pointers
