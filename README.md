@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0396-rotate-function](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0396-rotate-function) |
 | [0410-split-array-largest-sum](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0493-reverse-pairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0493-reverse-pairs) |
 | [0560-subarray-sum-equals-k](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0805-split-array-with-same-average](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0805-split-array-with-same-average) |
@@ -377,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0222-count-complete-tree-nodes](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0410-split-array-largest-sum](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0493-reverse-pairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0493-reverse-pairs) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
@@ -446,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0220-contains-duplicate-iii](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
+| [0493-reverse-pairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0493-reverse-pairs) |
 ## Database
 |  |
 | ------- |
@@ -596,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Segment Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0493-reverse-pairs) |
 | [1622-fancy-sequence](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1622-fancy-sequence) |
 ## Enumeration
 |  |
@@ -612,6 +616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0493-reverse-pairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0493-reverse-pairs) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 ## Counting
@@ -628,4 +633,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0493-reverse-pairs) |
+## Merge Sort
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
