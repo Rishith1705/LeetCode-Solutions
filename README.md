@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0198-house-robber) |
+| [0204-count-primes](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
 | [0220-contains-duplicate-iii](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [0239-sliding-window-maximum](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0357-count-numbers-with-unique-digits](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0396-rotate-function](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0396-rotate-function) |
@@ -655,6 +657,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [3546-equal-sum-grid-partition-i](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/3546-equal-sum-grid-partition-i) |
 | [3548-equal-sum-grid-partition-ii](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/3548-equal-sum-grid-partition-ii) |
 ## String Matching
@@ -683,6 +686,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0204-count-primes) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 ## Binary Indexed Tree
 |  |
