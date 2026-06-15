@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0061-rotate-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Tree
 |  |
 | ------- |
@@ -574,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0962-maximum-width-ramp](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0962-maximum-width-ramp) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1861-rotating-the-box](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1861-rotating-the-box) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3643-flip-square-submatrix-vertically](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/3643-flip-square-submatrix-vertically) |
 ## Matrix
