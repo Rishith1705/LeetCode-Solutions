@@ -4,14 +4,12 @@ class Solution {
         String[] words=s.split("\\s+");
         StringBuilder res=new StringBuilder();
         for(int i=words.length-1;i>=0;i--){
-            //StringBuilder temp = new StringBuilder(words[i]);
             res.append(words[i]);
             if(i!=0){
                 res.append(" ");
             }
         }
         return res.toString();
-       
         /*s ="the sky is blue"
         Output:"eht yks si eulb"
        s=s.trim();
