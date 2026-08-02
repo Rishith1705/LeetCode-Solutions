@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0805-split-array-with-same-average](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0805-split-array-with-same-average) |
 | [0846-hand-of-straights](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0846-hand-of-straights) |
 | [0874-walking-robot-simulation](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0874-walking-robot-simulation) |
+| [0877-stone-game](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [0930-binary-subarrays-with-sum](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0962-maximum-width-ramp](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0962-maximum-width-ramp) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0650-2-keys-keyboard](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0650-2-keys-keyboard) |
 | [0788-rotated-digits](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0788-rotated-digits) |
 | [0805-split-array-with-same-average](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0805-split-array-with-same-average) |
+| [0877-stone-game](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1622-fancy-sequence](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1622-fancy-sequence) |
@@ -427,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0788-rotated-digits](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0788-rotated-digits) |
 | [0805-split-array-with-same-average](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0805-split-array-with-same-average) |
+| [0877-stone-game](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [0907-sum-of-subarray-minimums](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [1143-longest-common-subsequence](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
@@ -827,4 +830,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
+| [0877-stone-game](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
