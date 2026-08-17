@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0396-rotate-function](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0396-rotate-function) |
 | [0410-split-array-largest-sum](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
+| [0414-third-maximum-number](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0486-predict-the-winner](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0486-predict-the-winner) |
 | [0493-reverse-pairs](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
@@ -564,6 +565,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0220-contains-duplicate-iii](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0220-contains-duplicate-iii) |
 | [0242-valid-anagram](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0242-valid-anagram) |
+| [0414-third-maximum-number](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0846-hand-of-straights](https://github.com/Rishith1705/LeetCode-Solutions/tree/master/0846-hand-of-straights) |
